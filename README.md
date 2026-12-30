@@ -1,9 +1,11 @@
 # Byobu Editor Sample
 
 屏風エディタ（Byobu Editor）用のサンプルカートリッジ配布リポジトリです。
-サンプル本体は Releases からダウンロードできます（公開準備中）。
+サンプル本体は Releases からダウンロードできます。
 
 屏風エディタ本体はこちらです: https://github.com/Hashibamiiro/byobu-editor
+
+Web版（ブラウザで開けます）: https://hashibamiiro.github.io/byobu-editor/
 
 ![台本画面](assets/screenshot-script.jpg)
 
